@@ -1,4 +1,4 @@
-Welcome to the java8Examples wiki!. This page discuss the changes introduced by Java 8.
+Welcome to the java8Examples wiki!. This page discuss the changes introduced in Java 8 release.
 
 **Lambda Expressions**
 
