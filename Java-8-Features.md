@@ -10,3 +10,6 @@ Welcome to the java8Examples wiki!. This page discuss the changes introduced in 
 What is Lambda Expression ? 
 * Lambda Expression is an anonymous function (Function with no name) .
 * * No Return type , no modifier , no name
+
+Examples present in this repository 
+1. Lambda Expression to print "Hello World");
